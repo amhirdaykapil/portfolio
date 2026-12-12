@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Got a project, idea or interesting problem? Start a conversation — Hirday Kapil.">
+    <title>Contact — Hirday Kapil</title>
+    <link rel="icon" type="image/png" href="assets/logo.png">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script>
+        (function () {
+            const savedTheme = localStorage.getItem('theme');
+            const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            const theme = savedTheme || (prefersDark ? 'dark' : 'light');
+            document.documentElement.setAttribute('data-theme', theme);
+        })();
+    </script>
+</head>
+
+<body class="inner-page">
+
+    <!-- Custom Scroll Progress -->
+    <div class="scroll-indicator" aria-hidden="true">
+        <div class="scroll-track">
+            <div class="scroll-progress"></div>
+            <div class="scroll-marker"></div>
+        </div>
+    </div>
+
+    <!-- Aurora Background -->
+    <div class="aurora" aria-hidden="true">
+        <div class="blob blob-one"></div>
+        <div class="blob blob-two"></div>
+        <div class="blob blob-three"></div>
+    </div>
+
+    <!-- Site Header -->
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Hirday Kapil home">
+            <span class="brand-mark">
+                <img src="assets/logo.png" alt="Hirday logo">
+            </span>
+            <span>Hirday Kapil</span>
+        </a>
+
+        <nav class="quick-nav" aria-label="Primary navigation">
+            <a href="about.html">About me</a>
+            <a href="projects.html">Projects</a>
+            <a href="skills.html">Skills</a>
+            <a href="experience.html">Experience</a>
+            <a href="contact.html" class="active" aria-current="page">Contact</a>
+        </nav>
+
+        <div class="career-actions">
+            <!-- Certificates -->
+            <!-- Certificates hidden until the section is complete. Remove these comment marks to show it again.
+            <a href="certificates.html" class="certificate-nav-button" aria-label="Certificates" title="Certificates">
+                <img src="assets/medals.png" alt="Certificates">
+            </a>
+            -->
+            <!-- Resume -->
+            <a class="resume-nav-button" href="assets/resume.pdf" download>
+                Resume ↓
+            </a>
+        </div>
+    </header>
+
+    <!-- Dark Mode Switch (Top Right) -->
+    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle theme">
+        <svg class="theme-icon sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+        </svg>
+        <svg class="theme-icon moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+    </button>
+
+    <!-- Main Content -->
+    <main class="page-main">
+        <a class="back-link" href="index.html">
+            <img src="assets/arrow-small-left.png" alt="" class="back-arrow-icon" aria-hidden="true">
+            Back home
+        </a>
+
+        <section class="page-hero">
+            <p class="eyebrow">05 — Contact</p>
+            <h1>Let's make something.</h1>
+            <p class="page-intro">Got a project, idea or interesting problem? Start a conversation.</p>
+        </section>
+
+        <section class="page-content">
+            <div class="contact-layout">
+
+                <!-- Left Column: Info & Action Buttons -->
+                <div>
+                    <p class="eyebrow">Let's build something</p>
+                    <h2>Have an idea?</h2>
+                    <p class="page-intro">
+                        Whether it's a product, website, experiment or AI idea, I'm always interested in building and learning.
+                    </p>
+
+                    <!-- Email Button -->
+                    <button class="primary-button copy-email-button" id="copy-email-button" type="button" aria-label="Copy email address">
+                        <span class="email-button-text">Email me →</span>
+                    </button>
+
+                    <!-- Social / Professional Links -->
+                    <div class="contact-options" role="list">
+                        <a href="https://www.linkedin.com/in/amhirdaykapil/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+                            LinkedIn ↗
+                        </a>
+                        <a href="https://github.com/amhirdaykapil" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+                            GitHub ↗
+                        </a>
+                        <a href="https://leetcode.com/u/amhirdaykapil" target="_blank" rel="noopener noreferrer" aria-label="LeetCode profile">
+                            LeetCode ↗
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Column: Contact Form -->
+                <form class="contact-form" id="contact-form" novalidate>
+                    <label>
+                        Name
+                        <input type="text" name="name" placeholder="Your name" required autocomplete="name">
+                    </label>
+
+                    <label>
+                        Email
+                        <input type="email" name="email" placeholder="you@example.com" required autocomplete="email">
+                    </label>
+
+                    <label>
+                        Message
+                        <textarea name="message" rows="5" placeholder="Tell me what's on your mind..." required></textarea>
+                    </label>
+
+                    <button class="primary-button" type="submit">
+                        Send message →
+                    </button>
+
+                    <p class="form-note" id="form-note" role="status" aria-live="polite"></p>
+                </form>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Site Footer -->
+    <footer class="site-footer">
+        <span>Caesio-ready portfolio</span>
+        <span>© <span id="year"></span> Hirday Kapil</span>
+    </footer>
+
+    <!-- Floating Caesio AI Assistant Button -->
+    <aside class="caesio-widget" id="caesio-widget" aria-label="Caesio AI Assistant">
+        <a class="caesio-widget__toggle" href="chat.html" aria-label="Open Caesio AI Chat">
+            <span class="caesio-widget__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/>
+                </svg>
+            </span>
+            <span class="caesio-widget__status" title="Online" aria-hidden="true"></span>
+            <span class="caesio-widget__tooltip" role="tooltip">Ask Caesio</span>
+        </a>
+    </aside>
+
+    <script src="js/caesio-chat.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

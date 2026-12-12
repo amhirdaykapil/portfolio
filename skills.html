@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tools and technologies I use to build — Hirday Kapil portfolio.">
+    <title>Skills — Hirday Kapil</title>
+    <link rel="icon" type="image/png" href="assets/logo.png">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    <script>
+        (function () {
+            const savedTheme = localStorage.getItem('theme');
+            const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            const theme = savedTheme || (prefersDark ? 'dark' : 'light');
+            document.documentElement.setAttribute('data-theme', theme);
+        })();
+    </script>
+</head>
+
+<body class="inner-page">
+
+    <!-- Custom Scroll Progress -->
+    <div class="scroll-indicator" aria-hidden="true">
+        <div class="scroll-track">
+            <div class="scroll-progress"></div>
+            <div class="scroll-marker"></div>
+        </div>
+    </div>
+
+    <!-- Aurora Background -->
+    <div class="aurora" aria-hidden="true">
+        <div class="blob blob-one"></div>
+        <div class="blob blob-two"></div>
+        <div class="blob blob-three"></div>
+    </div>
+
+    <!-- Site Header -->
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Hirday Kapil home">
+            <span class="brand-mark">
+                <img src="assets/logo.png" alt="Hirday logo">
+            </span>
+            <span>Hirday Kapil</span>
+        </a>
+
+        <nav class="quick-nav" aria-label="Primary navigation">
+            <a href="about.html">About me</a>
+            <a href="projects.html">Projects</a>
+            <a href="skills.html" class="active" aria-current="page">Skills</a>
+            <a href="experience.html">Experience</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="career-actions">
+            <!-- Certificates -->
+            <!-- Certificates hidden until the section is complete. Remove these comment marks to show it again.
+            <a href="certificates.html" class="certificate-nav-button" aria-label="Certificates" title="Certificates">
+                <img src="assets/medals.png" alt="Certificates">
+            </a>
+            -->
+            <!-- Resume -->
+            <a class="resume-nav-button" href="assets/resume.pdf" download>
+                Resume ↓
+            </a>
+        </div>
+    </header>
+
+    <!-- Dark Mode Switch (Top Right) -->
+    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle theme">
+        <svg class="theme-icon sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+        </svg>
+        <svg class="theme-icon moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+    </button>
+
+    <!-- Main Content -->
+    <main class="page-main">
+        <a class="back-link" href="index.html">
+            <img src="assets/arrow-small-left.png" alt="" class="back-arrow-icon" aria-hidden="true">
+            Back home
+        </a>
+
+        <section class="page-hero">
+            <p class="eyebrow">03 — Skills</p>
+            <h1>Tools I use to build.</h1>
+            <p class="page-intro">Not a fixed list — this page should evolve as my skills evolve.</p>
+        </section>
+
+        <section class="page-content skills-content">
+            <div class="skills-grid">
+
+                <!-- 01: Frontend Development -->
+                <article class="skill-card skill-card-frontend">
+                    <div class="skill-card-inner">
+                        <div class="skill-card-head">
+                            <span class="skill-card-num">01 — FRONTEND</span>
+                            <div class="skill-icon" aria-hidden="true">&lt;/&gt;</div>
+                        </div>
+
+                        <div class="skill-card-body">
+                            <h2>Frontend Development</h2>
+                            <p>Building clean, responsive interfaces with modern web technologies.</p>
+                        </div>
+
+                        <div class="skill-tags" role="list">
+                            <div class="skill-tag skill-tag--html" tabindex="0" role="listitem" aria-label="HTML">
+                                <span class="skill-tag__icon devicon-html5-plain colored" aria-hidden="true"></span>
+                                <span class="skill-tag__label">HTML</span>
+                            </div>
+                            <div class="skill-tag skill-tag--css" tabindex="0" role="listitem" aria-label="CSS">
+                                <span class="skill-tag__icon devicon-css3-plain colored" aria-hidden="true"></span>
+                                <span class="skill-tag__label">CSS</span>
+                            </div>
+                            <div class="skill-tag skill-tag--javascript" tabindex="0" role="listitem" aria-label="JavaScript">
+                                <span class="skill-tag__icon devicon-javascript-plain colored" aria-hidden="true"></span>
+                                <span class="skill-tag__label">JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card-decoration decoration-code-lines" aria-hidden="true">
+                        <span class="code-line l1"></span>
+                        <span class="code-line l2"></span>
+                        <span class="code-line l3"></span>
+                        <span class="code-line l4"></span>
+                        <span class="code-line l5"></span>
+                    </div>
+                </article>
+
+                <!-- 02: Programming -->
+                <article class="skill-card skill-card-programming">
+                    <div class="skill-card-inner">
+                        <div class="skill-card-head">
+                            <span class="skill-card-num">02 — CODE</span>
+                            <div class="skill-icon" aria-hidden="true">{ }</div>
+                        </div>
+
+                        <div class="skill-card-body">
+                            <h2>Programming</h2>
+                            <p>Learning through logic, experimentation and building small systems.</p>
+                        </div>
+
+                        <div class="skill-tags" role="list">
+                            <div class="skill-tag skill-tag--python" tabindex="0" role="listitem" aria-label="Python">
+                                <span class="skill-tag__icon devicon-python-plain colored" aria-hidden="true"></span>
+                                <span class="skill-tag__label">Python</span>
+                            </div>
+                            <div class="skill-tag skill-tag--java" tabindex="0" role="listitem" aria-label="Java">
+                                <span class="skill-tag__icon devicon-java-plain colored" aria-hidden="true"></span>
+                                <span class="skill-tag__label">Java</span>
+                            </div>
+                            <div class="skill-tag skill-tag--c" tabindex="0" role="listitem" aria-label="C">
+                                <span class="skill-tag__icon devicon-c-plain colored" aria-hidden="true"></span>
+                                <span class="skill-tag__label">C</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card-decoration decoration-dots-grid" aria-hidden="true"></div>
+                </article>
+
+                <!-- 03: AI & Technology -->
+                <article class="skill-card skill-card-ai">
+                    <div class="skill-card-inner">
+                        <div class="skill-card-head">
+                            <span class="skill-card-num">03 — AI & ML</span>
+                            <div class="skill-icon" aria-hidden="true">✦</div>
+                        </div>
+
+                        <div class="skill-card-body">
+                            <h2>AI & Technology</h2>
+                            <p>Exploring intelligent systems and practical AI applications.</p>
+                        </div>
+
+                        <div class="skill-tags" role="list">
+                            <div class="skill-tag skill-tag--ai" tabindex="0" role="listitem" aria-label="Artificial Intelligence">
+                                <span class="skill-tag__icon" aria-hidden="true">✦</span>
+                                <span class="skill-tag__label">AI</span>
+                            </div>
+                            <div class="skill-tag skill-tag--rag" tabindex="0" role="listitem" aria-label="Retrieval Augmented Generation">
+                                <span class="skill-tag__icon" aria-hidden="true">
+                                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                        <circle cx="11" cy="11" r="7.5"></circle>
+                                        <line x1="21" y1="21" x2="16.5" y2="16.5"></line>
+                                    </svg>
+                                </span>
+                                <span class="skill-tag__label">RAG</span>
+                            </div>
+                            <div class="skill-tag skill-tag--llms" tabindex="0" role="listitem" aria-label="Large Language Models">
+                                <span class="skill-tag__icon" aria-hidden="true">⚡</span>
+                                <span class="skill-tag__label">LLMs</span>
+                            </div>
+                            <div class="skill-tag skill-tag--embeddings" tabindex="0" role="listitem" aria-label="Embeddings & Vectors">
+                                <span class="skill-tag__icon" aria-hidden="true">❖</span>
+                                <span class="skill-tag__label">Embeddings</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card-decoration decoration-orbit" aria-hidden="true">
+                        <div class="orbit-ring ring-1"></div>
+                        <div class="orbit-ring ring-2"></div>
+                        <div class="orbit-ring ring-3"></div>
+                        <div class="orbit-center"></div>
+                    </div>
+                </article>
+
+                <!-- 04: Tools & Platforms -->
+                <article class="skill-card skill-card-tools">
+                    <div class="skill-card-inner">
+                        <div class="skill-card-head">
+                            <span class="skill-card-num">04 — TOOLS</span>
+                            <div class="skill-icon" aria-hidden="true">✳</div>
+                        </div>
+
+                        <div class="skill-card-body">
+                            <h2>Tools & Platforms</h2>
+                            <p>The tools I use to turn ideas into working products.</p>
+                        </div>
+
+                        <div class="skill-tags" role="list">
+                            <div class="skill-tag skill-tag--git" tabindex="0" role="listitem" aria-label="Git">
+                                <span class="skill-tag__icon devicon-git-plain colored" aria-hidden="true"></span>
+                                <span class="skill-tag__label">Git</span>
+                            </div>
+                            <div class="skill-tag skill-tag--github" tabindex="0" role="listitem" aria-label="GitHub">
+                                <span class="skill-tag__icon devicon-github-original" aria-hidden="true"></span>
+                                <span class="skill-tag__label">GitHub</span>
+                            </div>
+                            <div class="skill-tag skill-tag--firebase" tabindex="0" role="listitem" aria-label="Firebase">
+                                <span class="skill-tag__icon devicon-firebase-plain colored" aria-hidden="true"></span>
+                                <span class="skill-tag__label">Firebase</span>
+                            </div>
+                            <div class="skill-tag skill-tag--antigravity" tabindex="0" role="listitem" aria-label="Antigravity IDE">
+                                <span class="skill-tag__icon" aria-hidden="true">🚀</span>
+                                <span class="skill-tag__label">Antigravity</span>
+                            </div>
+                            <div class="skill-tag skill-tag--apis" tabindex="0" role="listitem" aria-label="APIs & Integration">
+                                <span class="skill-tag__icon" aria-hidden="true">⇄</span>
+                                <span class="skill-tag__label">APIs</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card-decoration decoration-plus-star" aria-hidden="true">
+                        <svg width="42" height="42" viewBox="0 0 42 42" fill="none">
+                            <path d="M21 4V38M4 21H38" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+                            <circle cx="21" cy="21" r="2.5" fill="currentColor" />
+                        </svg>
+                    </div>
+                </article>
+
+                <!-- 05: Currently Exploring -->
+                <article class="skill-card skill-card-explore">
+                    <div class="skill-card-inner">
+                        <div class="skill-card-head">
+                            <span class="skill-card-num">05 — EXPLORING</span>
+                            <span class="exploring-status">
+                                <i></i> Always learning
+                            </span>
+                        </div>
+
+                        <div class="skill-card-body">
+                            <h2>Currently Exploring</h2>
+                            <p>New technologies, better systems and interesting ways to build.</p>
+                        </div>
+
+                        <div class="skill-tags" role="list">
+                            <div class="skill-tag skill-tag--webdev" tabindex="0" role="listitem" aria-label="Web Development">
+                                <span class="skill-tag__icon" aria-hidden="true">&lt;/&gt;</span>
+                                <span class="skill-tag__label">Web Development</span>
+                            </div>
+                            <div class="skill-tag skill-tag--automation" tabindex="0" role="listitem" aria-label="Automation">
+                                <span class="skill-tag__icon" aria-hidden="true">⚙</span>
+                                <span class="skill-tag__label">Automation</span>
+                            </div>
+                            <div class="skill-tag skill-tag--uiux" tabindex="0" role="listitem" aria-label="UI and UX Design">
+                                <span class="skill-tag__icon" aria-hidden="true">◈</span>
+                                <span class="skill-tag__label">UI / UX</span>
+                            </div>
+                            <div class="skill-tag skill-tag--responsive" tabindex="0" role="listitem" aria-label="Responsive Design">
+                                <span class="skill-tag__icon" aria-hidden="true">📱</span>
+                                <span class="skill-tag__label">Responsive Design</span>
+                            </div>
+                            <div class="skill-tag skill-tag--problem-solving" tabindex="0" role="listitem" aria-label="Problem Solving">
+                                <span class="skill-tag__icon" aria-hidden="true">💡</span>
+                                <span class="skill-tag__label">Problem Solving</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card-decoration decoration-growing-graph" aria-hidden="true">
+                        <svg width="104" height="64" viewBox="0 0 104 64" fill="none">
+                            <rect x="12" y="38" width="7" height="18" rx="3.5" fill="currentColor" opacity="0.32" />
+                            <rect x="27" y="30" width="7" height="26" rx="3.5" fill="currentColor" opacity="0.46" />
+                            <rect x="42" y="23" width="7" height="33" rx="3.5" fill="currentColor" opacity="0.62" />
+                            <rect x="57" y="15" width="7" height="41" rx="3.5" fill="currentColor" opacity="0.78" />
+                            <rect x="72" y="7" width="7" height="49" rx="3.5" fill="currentColor" opacity="0.95" />
+                            <path d="M15.5 34 L30.5 26 L45.5 19 L60.5 12 L75.5 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                            <circle cx="75.5" cy="4" r="2.5" fill="currentColor"/>
+                            <circle cx="75.5" cy="4" r="5.5" stroke="currentColor" stroke-width="1" opacity="0.4"/>
+                        </svg>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Site Footer -->
+    <footer class="site-footer">
+        <span>Caesio-ready portfolio</span>
+        <span>© <span id="year"></span> Hirday Kapil</span>
+    </footer>
+
+    <!-- Floating Caesio AI Assistant Button -->
+    <aside class="caesio-widget" id="caesio-widget" aria-label="Caesio AI Assistant">
+        <a class="caesio-widget__toggle" href="chat.html" aria-label="Open Caesio AI Chat">
+            <span class="caesio-widget__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/>
+                </svg>
+            </span>
+            <span class="caesio-widget__status" title="Online" aria-hidden="true"></span>
+            <span class="caesio-widget__tooltip" role="tooltip">Ask Caesio</span>
+        </a>
+    </aside>
+
+    <script src="js/caesio-chat.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

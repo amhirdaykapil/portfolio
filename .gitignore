@@ -1,0 +1,13 @@
+# Local editor / Claude settings
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+
+# Secrets: never commit API keys
+.env
+.env.*
+
+# Old copy of the site kept locally
+AI-Portfolio/

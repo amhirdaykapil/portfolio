@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Caesio AI — Intelligent Portfolio Guide for Hirday Kapil. Ask anything about projects, skills, and experience.">
+    <title>Caesio AI Assistant — Hirday Kapil</title>
+    <link rel="icon" type="image/png" href="assets/logo.png">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/style.css?v=3">
+    <script>
+        (function () {
+            const savedTheme = localStorage.getItem('theme');
+            const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            const theme = savedTheme || (prefersDark ? 'dark' : 'light');
+            document.documentElement.setAttribute('data-theme', theme);
+        })();
+    </script>
+</head>
+
+<body class="chat-body">
+
+    <!-- Aurora Background -->
+    <div class="aurora" aria-hidden="true">
+        <div class="blob blob-one"></div>
+        <div class="blob blob-two"></div>
+        <div class="blob blob-three"></div>
+        <div class="blob blob-four"></div>
+    </div>
+
+    <!-- Site Header -->
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Hirday Kapil home">
+            <span class="brand-mark">
+                <img src="assets/logo.png" alt="Hirday logo">
+            </span>
+            <span>Hirday Kapil</span>
+        </a>
+
+        <nav class="quick-nav" aria-label="Primary navigation">
+            <a href="about.html">About me</a>
+            <a href="projects.html">Projects</a>
+            <a href="skills.html">Skills</a>
+            <a href="experience.html">Experience</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="career-actions">
+            <!-- Certificates -->
+            <!-- Certificates hidden until the section is complete. Remove these comment marks to show it again.
+            <a href="certificates.html" class="certificate-nav-button" aria-label="Certificates" title="Certificates">
+                <img src="assets/medals.png" alt="Certificates">
+            </a>
+            -->
+            <!-- Resume -->
+            <a class="resume-nav-button" href="assets/resume.pdf" download>
+                Resume ↓
+            </a>
+        </div>
+    </header>
+
+    <!-- Dark Mode Switch (Top Right) -->
+    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle theme">
+        <svg class="theme-icon sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+        </svg>
+        <svg class="theme-icon moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+    </button>
+
+    <!-- Full-Page AI Conversation Flow -->
+    <main class="chat-page" id="chat-page" aria-label="Caesio AI Conversation">
+        <!-- Toolbar: shown only while a conversation exists -->
+        <div class="chat-toolbar" id="chat-toolbar" hidden>
+            <button class="chat-btn-clear" id="chat-btn-clear" type="button" title="Delete this conversation">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="3 6 5 6 21 6"></polyline>
+                    <path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"></path>
+                    <path d="M10 11v6M14 11v6"></path>
+                    <path d="M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"></path>
+                </svg>
+                <span>Clear chat</span>
+            </button>
+        </div>
+
+        <!-- Messages Area on Page Background -->
+        <div class="chat-messages" id="chat-messages">
+            <!-- Welcome State rendered when history is empty -->
+            <div class="chat-welcome" id="chat-welcome">
+                <div class="caesio-mark" aria-hidden="true">✦</div>
+                <h1>Caesio</h1>
+                <p>Your guide to Hirday's portfolio. Ask me anything about his work and ideas.</p>
+
+                <div class="chat-welcome__chips">
+                    <button class="chat-chip" type="button" data-prompt="What are Hirday's core skills?">
+                        <span class="chip-title">What are his core skills?</span>
+                        <span class="chip-desc">Frontend, Python, AI systems</span>
+                    </button>
+                    <button class="chat-chip" type="button" data-prompt="Tell me about Hirday's projects">
+                        <span class="chip-title">Tell me about his projects</span>
+                        <span class="chip-desc">Caesio AI & the Packmate app</span>
+                    </button>
+                    <button class="chat-chip" type="button" data-prompt="What is Hirday's work experience?">
+                        <span class="chip-title">What is his work experience?</span>
+                        <span class="chip-desc">Product Development Intern</span>
+                    </button>
+                    <button class="chat-chip" type="button" data-prompt="What is he currently building?">
+                        <span class="chip-title">What is he building now?</span>
+                        <span class="chip-desc">AI agents & interactive products</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Floating Pinned Bottom Input Area -->
+        <div class="chat-input-area" id="chat-input-area">
+            <div class="chat-input-container">
+                <form class="chat-input-form" id="chat-input-form">
+                    <label class="sr-only" for="chat-input">Ask Caesio anything</label>
+                    <input id="chat-input" type="text" placeholder="Ask Caesio anything about Hirday's portfolio..." autocomplete="off" required>
+                    <button id="chat-send" type="submit" aria-label="Send message">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="22" y1="2" x2="11" y2="13"></line>
+                            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                        </svg>
+                    </button>
+                </form>
+
+                <div class="chat-input-meta">
+                    <span class="chat-disclaimer">Caesio is an AI guide exploring Hirday's work & skills.</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/caesio-chat.js?v=4"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hirday Kapil — Product Builder, AI Builder, UI & UX Designer and Front-End Developer.">
+    <title>Hirday Kapil — Portfolio</title>
+    <link rel="icon" type="image/png" href="assets/logo.png">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script>
+        (function () {
+            const savedTheme = localStorage.getItem('theme');
+            const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            const theme = savedTheme || (prefersDark ? 'dark' : 'light');
+            document.documentElement.setAttribute('data-theme', theme);
+        })();
+    </script>
+</head>
+
+<body class="home-page">
+
+    <!-- Aurora Background -->
+    <div class="aurora" aria-hidden="true">
+        <div class="blob blob-one"></div>
+        <div class="blob blob-two"></div>
+        <div class="blob blob-three"></div>
+        <div class="blob blob-four"></div>
+    </div>
+
+    <!-- Site Header -->
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Hirday Kapil home">
+            <span class="brand-mark">
+                <img src="assets/logo.png" alt="Hirday logo">
+            </span>
+            <span>Hirday Kapil</span>
+        </a>
+
+        <nav class="quick-nav" aria-label="Primary navigation">
+            <a href="about.html">About me</a>
+            <a href="projects.html">Projects</a>
+            <a href="skills.html">Skills</a>
+            <a href="experience.html">Experience</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="career-actions">
+            <!-- Certificates -->
+            <!-- Certificates hidden until the section is complete. Remove these comment marks to show it again.
+            <a href="certificates.html" class="certificate-nav-button" aria-label="Certificates" title="Certificates">
+                <img src="assets/medals.png" alt="Certificates">
+            </a>
+            -->
+            <!-- Resume -->
+            <a class="resume-nav-button" href="assets/resume.pdf" download>
+                Resume ↓
+            </a>
+        </div>
+    </header>
+
+    <!-- Dark Mode Switch (Top Right) -->
+    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle theme">
+        <svg class="theme-icon sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+        </svg>
+        <svg class="theme-icon moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+    </button>
+
+    <!-- Hero / Home Content -->
+    <main class="home">
+        <section class="hero">
+
+            <!-- Hero Intro -->
+            <div class="hero-intro">
+                <img class="mini-mark" src="assets/logo.png" alt="Hirday Kapil logo">
+
+                <p>
+                    Hey, I'm Hirday
+                    <span aria-hidden="true">👋</span>
+                </p>
+
+                <h1 id="changing-title">AI Builder</h1>
+
+                <p class="hero-subtitle">
+                    I build digital products, interfaces and intelligent experiences.
+                </p>
+            </div>
+
+            <!-- Caesio 3D Eyes -->
+            <div class="caesio-eyes" id="caesio-eyes" aria-label="Caesio AI mascot">
+                <div class="eye">
+                    <div class="iris">
+                        <div class="pupil"></div>
+                    </div>
+                </div>
+
+                <div class="eye">
+                    <div class="iris">
+                        <div class="pupil"></div>
+                    </div>
+                </div>
+
+                <div class="caesio-name">
+                    CAESIO
+                </div>
+            </div>
+
+            <!-- AI Chat Box -->
+            <div class="chat-box" role="search">
+                <label class="sr-only" for="question">Ask Caesio</label>
+                <input id="question" type="text" placeholder="Ask Caesio anything..." autocomplete="off">
+                <button id="ask-button" type="button" aria-label="Submit question">
+                    →
+                </button>
+            </div>
+
+            <p class="chat-note">
+                Caesio will become my portfolio's AI guide.
+            </p>
+
+        </section>
+    </main>
+
+    <!-- Site Footer -->
+    <footer class="home-footer">
+        <span>Built with curiosity.</span>
+        <span>© <span id="year"></span> Hirday Kapil</span>
+    </footer>
+
+    <script src="js/caesio-chat.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

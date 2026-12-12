@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Real-world applications, tools, and projects built to solve genuine problems — Hirday Kapil.">
+    <title>Projects — Hirday Kapil</title>
+    <link rel="icon" type="image/png" href="assets/logo.png">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/style.css?v=5">
+    <script>
+        (function () {
+            const savedTheme = localStorage.getItem('theme');
+            const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            const theme = savedTheme || (prefersDark ? 'dark' : 'light');
+            document.documentElement.setAttribute('data-theme', theme);
+        })();
+    </script>
+</head>
+
+<body class="inner-page">
+
+    <!-- Custom Scroll Progress -->
+    <div class="scroll-indicator" aria-hidden="true">
+        <div class="scroll-track">
+            <div class="scroll-progress"></div>
+            <div class="scroll-marker"></div>
+        </div>
+    </div>
+
+    <!-- Aurora Background -->
+    <div class="aurora" aria-hidden="true">
+        <div class="blob blob-one"></div>
+        <div class="blob blob-two"></div>
+        <div class="blob blob-three"></div>
+    </div>
+
+    <!-- Site Header -->
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Hirday Kapil home">
+            <span class="brand-mark">
+                <img src="assets/logo.png" alt="Hirday logo">
+            </span>
+            <span>Hirday Kapil</span>
+        </a>
+
+        <nav class="quick-nav" aria-label="Primary navigation">
+            <a href="about.html">About me</a>
+            <a href="projects.html" class="active" aria-current="page">Projects</a>
+            <a href="skills.html">Skills</a>
+            <a href="experience.html">Experience</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="career-actions">
+            <!-- Certificates -->
+            <!-- Certificates hidden until the section is complete. Remove these comment marks to show it again.
+            <a href="certificates.html" class="certificate-nav-button" aria-label="Certificates" title="Certificates">
+                <img src="assets/medals.png" alt="Certificates">
+            </a>
+            -->
+            <!-- Resume -->
+            <a class="resume-nav-button" href="assets/resume.pdf" download>
+                Resume ↓
+            </a>
+        </div>
+    </header>
+
+    <!-- Dark Mode Switch (Top Right) -->
+    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle theme">
+        <svg class="theme-icon sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+        </svg>
+        <svg class="theme-icon moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+    </button>
+
+    <!-- Main Content -->
+    <main class="page-main">
+        <a class="back-link" href="index.html">
+            <img src="assets/arrow-small-left.png" alt="" class="back-arrow-icon" aria-hidden="true">
+            Back home
+        </a>
+
+        <section class="page-hero">
+            <p class="eyebrow">02 — Projects</p>
+            <h1>What I’ve been building.</h1>
+            <p class="page-intro">Real-world applications, tools, and projects built to solve genuine problems.</p>
+        </section>
+
+        <section class="page-content">
+            <div class="project-list">
+
+                <!-- Project 01: Caesio AI -->
+                <article class="project-card">
+                    <div class="project-preview">
+                        <img src="assets/caesio_ai.png" alt="Caesio AI project preview">
+                    </div>
+
+                    <div class="project-info">
+                        <div class="project-heading">
+                            <div>
+                                <h2>Caesio AI</h2>
+                                <span class="project-role">AI Portfolio Assistant</span>
+                            </div>
+                            <span class="project-status live">In Progress</span>
+                        </div>
+
+                        <p>The AI guide on this portfolio. Visitors ask about my skills, projects and experience, and Caesio answers in short, bullet-point replies that stream in word by word. A Python FastAPI server keeps the API key private, sends the chat to Google's Gemini API with a system prompt built from my portfolio facts, and the site falls back to offline answers if the AI is unavailable.</p>
+
+                        <div class="tag-list" role="list">
+                            <span>Gemini API</span>
+                            <span>Python</span>
+                            <span>FastAPI</span>
+                            <span>JavaScript</span>
+                            <span>Prompt Design</span>
+                        </div>
+
+                        <div class="project-footer">
+                            <span>2026 — Present</span>
+                            <a class="project-link" href="chat.html">Try Caesio ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 02: KisanMitra AI (crop disease detection) -->
+                <article class="project-card">
+                    <div class="project-preview project-preview-two">
+                        <div class="preview-window">
+                            <div class="preview-bar">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+
+                            <div class="preview-dashboard">
+                                <aside></aside>
+                                <div class="dashboard-main">
+                                    <div class="dash-heading"></div>
+                                    <div class="dash-row">
+                                        <span></span>
+                                        <span></span>
+                                    </div>
+                                    <div class="dash-row">
+                                        <span></span>
+                                        <span></span>
+                                    </div>
+                                    <div class="dash-row">
+                                        <span></span>
+                                        <span></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-info">
+                        <div class="project-heading">
+                            <div>
+                                <h2>KisanMitra AI</h2>
+                                <span class="project-role">Crop Disease Detection</span>
+                            </div>
+                            <span class="project-status">Project</span>
+                        </div>
+
+                        <p>A deep learning web app that spots crop diseases from a photo of a leaf and suggests treatments. A ResNet50 model trained on the PlantVillage dataset recognises 17 crop-disease classes with about 92% validation accuracy, and a Streamlit dashboard shows the top predictions with their confidence.</p>
+
+                        <div class="tag-list" role="list">
+                            <span>Deep Learning</span>
+                            <span>Python</span>
+                            <span>TensorFlow</span>
+                            <span>Streamlit</span>
+                            <span>OpenCV</span>
+                        </div>
+
+                        <div class="project-footer">
+                            <span>Computer Vision · Agriculture</span>
+                            <a class="project-link" href="https://github.com/amhirdaykapil/kisanmitra_ai" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 03: Packmate AI Quote Assistant -->
+                <article class="project-card">
+                    <div class="project-preview project-preview-three">
+                        <div class="preview-window">
+                            <div class="preview-bar">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+
+                            <div class="preview-quote" aria-hidden="true">
+                                <div class="quote-message">500 boxes, 12×10×8 in, 5 ply, by next week</div>
+                                <div class="quote-arrow">↓</div>
+                                <div class="quote-sheet">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-info">
+                        <div class="project-heading">
+                            <div>
+                                <h2>Packmate AI Quote Assistant</h2>
+                                <span class="project-role">AI Integration for Packmate</span>
+                            </div>
+                            <span class="project-status progress">In Progress</span>
+                        </div>
+
+                        <p>Turns messy customer orders from WhatsApp messages, emails or photos into ready-to-send quotations inside Packmate. Gemini reads the order and pulls out size, ply, quantity and deadline as structured data; Packmate's own calculator works out the weight and price, and staff review the draft, with any unclear fields flagged, before sending it in one tap.</p>
+
+                        <div class="tag-list" role="list">
+                            <span>Gemini API</span>
+                            <span>Structured Outputs</span>
+                            <span>Flutter</span>
+                            <span>FastAPI</span>
+                        </div>
+
+                        <div class="project-footer">
+                            <span>2026 — Present</span>
+                            <span>Packmate integration</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Site Footer -->
+    <footer class="site-footer">
+        <span>Caesio-ready portfolio</span>
+        <span>© <span id="year"></span> Hirday Kapil</span>
+    </footer>
+
+    <!-- Floating Caesio AI Assistant Button -->
+    <aside class="caesio-widget" id="caesio-widget" aria-label="Caesio AI Assistant">
+        <a class="caesio-widget__toggle" href="chat.html" aria-label="Open Caesio AI Chat">
+            <span class="caesio-widget__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/>
+                </svg>
+            </span>
+            <span class="caesio-widget__status" title="Online" aria-hidden="true"></span>
+            <span class="caesio-widget__tooltip" role="tooltip">Ask Caesio</span>
+        </a>
+    </aside>
+
+    <script src="js/caesio-chat.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
