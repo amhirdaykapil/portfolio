@@ -14,7 +14,7 @@ the browser's JavaScript is public, so the key must live here, on the
 server, and the browser talks to this server instead of to the AI.
 
 Run it:
-    pip install -r server/requirements.txt
+    pip install -r requirements.txt
     set GEMINI_API_KEY (or ANTHROPIC_API_KEY) in your terminal (see GUIDE.md)
     python server/app.py
 Then open http://localhost:8765
@@ -38,7 +38,7 @@ from pydantic import BaseModel
 # 1. Settings
 # --------------------------------------------------------------------------
 
-SITE_DIR = Path(__file__).resolve().parent.parent  # the portfolio folder
+SITE_DIR = Path(__file__).resolve().parent.parent / "public"  # the website files
 PORT = int(os.environ.get("PORT", "8765"))
 # 127.0.0.1 = only this computer. Hosting services need HOST=0.0.0.0.
 HOST = os.environ.get("HOST", "127.0.0.1")
@@ -112,7 +112,7 @@ if PROVIDER == "gemini":
 elif PROVIDER == "claude":
     claude_client = anthropic.Anthropic()  # reads ANTHROPIC_API_KEY
 
-app = FastAPI()
+app = FastAPI(docs_url=None, redoc_url=None, openapi_url=None)  # no public API docs pages
 
 
 class ChatMessage(BaseModel):
@@ -252,8 +252,11 @@ def chat(request: ChatRequest):
 # --------------------------------------------------------------------------
 # 5. Serve the website itself (must come after the /api routes)
 # --------------------------------------------------------------------------
+# On Vercel, files in public/ are served by Vercel's CDN, so the app only
+# handles /api/chat there. Locally, the app serves public/ itself.
 
-app.mount("/", StaticFiles(directory=SITE_DIR, html=True), name="site")
+if not os.environ.get("VERCEL"):
+    app.mount("/", StaticFiles(directory=SITE_DIR, html=True), name="site")
 
 
 if __name__ == "__main__":

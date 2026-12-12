@@ -11,3 +11,6 @@ __pycache__/
 
 # Old copy of the site kept locally
 AI-Portfolio/
+
+# Vercel CLI local folder
+.vercel/

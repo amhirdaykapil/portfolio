@@ -1,0 +1,17 @@
+# Used by Vercel to run the Caesio chat server.
+# Keep the dependency list in sync with requirements.txt (used for local installs).
+
+[project]
+name = "portfolio"
+version = "1.0.0"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=2.13",
+    "fastapi>=0.115",
+    "uvicorn>=0.30",
+    "google-genai>=3.9",
+]
+
+[tool.vercel]
+# Where the FastAPI app lives: server/app.py, variable "app"
+entrypoint = "server.app:app"

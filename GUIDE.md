@@ -119,7 +119,7 @@ becomes worth it when you have far more text than that.
 2. **Install the Python packages** (one time):
 
    ```powershell
-   pip install -r server/requirements.txt
+   pip install -r requirements.txt
    ```
 
 3. **Give the server your key.** Set it for the current PowerShell window
@@ -143,11 +143,11 @@ becomes worth it when you have far more text than that.
 5. Open http://localhost:8765 and ask Caesio something.
 
 Without a key the site still works: the server answers `503`, and the chat
-falls back to the built-in canned answers in `js/caesio-chat.js`
+falls back to the built-in canned answers in `public/js/caesio-chat.js`
 (`generateMockResponse`). The same fallback kicks in on static hosting
 such as GitHub Pages, where there is no server.
 
-Never commit your key, and never put it in any file under `js/`.
+Never commit your key, and never put it in any file under `public/`.
 
 ## 5. Things to try (and where)
 
@@ -158,7 +158,7 @@ Never commit your key, and never put it in any file under `js/`.
 | A different model | set `$env:CAESIO_MODEL` before starting the server, e.g. `"gemini-3.1-flash-lite"` or `"claude-haiku-5-5"` |
 | Longest allowed reply | `MAX_REPLY_TOKENS` in `server/app.py` |
 | How much history is sent | `MAX_HISTORY` in `server/app.py` |
-| How the reply is shown | `triggerAiResponse` in `js/caesio-chat.js` |
+| How the reply is shown | `triggerAiResponse` in `public/js/caesio-chat.js` |
 
 **Cost:** Gemini's free tier costs nothing but has per-minute and per-day
 request limits; when you hit them, Caesio says it's busy. On paid plans
